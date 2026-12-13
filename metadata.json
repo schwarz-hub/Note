@@ -1,0 +1,6 @@
+{
+  "name": "Dark Planner",
+  "description": "Ultra-tmavý minimalistický plánovač inšpirovaný koženým špirálovým zápisníkom s poznámkami v Room databáze, úlohami a kalendárom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

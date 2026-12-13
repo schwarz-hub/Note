@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">Dark Planner</string>
+    <string name="planner_subtitle">DISCIPLÍNA</string>
+    <string name="label_nameday_prefix">MENINY:</string>
+    <string name="static_temperature">3°C</string>
+
+    <string name="tab_notes">POZNÁMKY</string>
+    <string name="tab_tasks">TASKY</string>
+    <string name="tab_calendar">KALENDÁR</string>
+
+    <string name="btn_save">ULOŽIŤ</string>
+    <string name="btn_back">SPÄŤ</string>
+    <string name="btn_delete">ZMAZAŤ</string>
+    <string name="btn_cancel">ZRUŠIŤ</string>
+    <string name="btn_add">PRIDAŤ</string>
+    <string name="btn_today">DNES</string>
+    <string name="btn_tomorrow">ZAJTRA</string>
+    <string name="btn_close">ZAVRIEŤ</string>
+    <string name="btn_dismiss">POTVRDIŤ</string>
+    <string name="btn_reset">RESETOVAŤ</string>
+
+    <string name="editor_new_note">NOVÁ POZNÁMKA</string>
+    <string name="editor_edit_note">ÚPRAVA POZNÁMKY</string>
+    <string name="hint_note_title">NÁZOV POZNÁMKY</string>
+    <string name="hint_note_body">NAPÍŠTE SVOJE MYŠLIENKY…</string>
+    <string name="empty_notes">ZATIAĽ ŽIADNE POZNÁMKY. KLIKNITE NA + PRE PRIDANIE.</string>
+
+    <string name="label_color_tag">FAREBNÉ ROZLÍŠENIE</string>
+    <string name="label_reminder">UPOZORNENIE</string>
+    <string name="label_reminder_time">ČAS PREHRATIA</string>
+    <string name="label_reminder_sound">SCI-FI ZVUK (20 DRUHOV)</string>
+    <string name="label_reminder_active">AKTÍVNE O %1$s</string>
+    <string name="label_in_one_min">+1 MIN</string>
+    <string name="label_in_five_min">+5 MIN</string>
+
+    <string name="dialog_new_task">NOVÁ ÚLOHA</string>
+    <string name="dialog_edit_task">ÚPRAVA ÚLOHY</string>
+    <string name="hint_task_title">NÁZOV ÚLOHY…</string>
+    <string name="empty_tasks">ŽIADNE ÚLOHY NA DNES. PRIDAJTE NOVÚ ÚLOHU.</string>
+
+    <string name="settings_title">NASTAVENIA</string>
+    <string name="dialog_theme_title">TÉMA A MATERIÁL</string>
+    <string name="dialog_theme_subtitle">FAREBNÉ VARIÁCIE A POVRCHY</string>
+    <string name="settings_counter_title">POČÍTADLO KLIKOV</string>
+    <string name="settings_counter_hint">KLIKNITE NA POČÍTADLO ALEBO TLAČIDLO</string>
+    <string name="settings_counter_sound_label">ZVUK KLIKU (20 SCI-FI)</string>
+    <string name="settings_calculator_title">KALKULAČKA</string>
+    <string name="calc_error">CHYBA</string>
+
+    <string name="calendar_google_title">GOOGLE KALENDÁR</string>
+    <string name="calendar_target_account">ÚČET: %1$s</string>
+    <string name="calendar_connected_as">PRIPOJENÝ: %1$s</string>
+    <string name="calendar_btn_connect">PRIPOJIŤ</string>
+    <string name="calendar_btn_sync">SYNC</string>
+    <string name="calendar_btn_disconnect">ODPOJIŤ</string>
+    <string name="calendar_syncing">SYNCHRONIZUJEM…</string>
+    <string name="calendar_synced_at">SYNC: %1$s</string>
+    <string name="calendar_no_events_day">PRE TENTO DEŇ NIE SÚ ŽIADNE GOOGLE UDALOSTI.</string>
+    <string name="calendar_not_connected_hint">PRIPOJTE ÚČET SCHWARZ@ORBIS.SK PRE NAČÍTANIE UDALOSTÍ.</string>
+    <string name="calendar_all_day">CELÝ DEŇ</string>
+
+    <string name="alert_reminder_title">SCI-FI UPOZORNENIE</string>
+    <string name="channel_reminder_name">Upozornenia na poznámky</string>
+    <string name="channel_reminder_desc">Plánované sci-fi zvukové upozornenia pre poznámky</string>
+
+    <string name="cd_weather_icon">Ikona počasia</string>
+    <string name="cd_add_fab">Pridať nový záznam</string>
+    <string name="cd_back_to_list">Späť na zoznam</string>
+    <string name="cd_delete_item">Zmazať položku</string>
+    <string name="cd_edit_task">Upraviť úlohu a farbu</string>
+    <string name="cd_hamburger_menu">Otvoriť nastavenia</string>
+    <string name="cd_close_menu">Zavrieť nastavenia</string>
+    <string name="cd_increment_counter">Pripočítať kliknutie</string>
+    <string name="cd_reset_counter">Resetovať počítadlo</string>
+    <string name="cd_prev_month">Predchádzajúci mesiac</string>
+    <string name="cd_next_month">Nasledujúci mesiac</string>
+    <string name="cd_preview_sound">Prehrať ukážku zvuku</string>
+    <string name="cd_sync_calendar">Synchronizovať Google Kalendár</string>
+    <string name="cd_disconnect_calendar">Odpojiť Google Kalendár</string>
+
+    <string name="tab_ai">AI KOUČ</string>
+
+    <string name="auth_subtitle">CLOUD SYNC · GEMINI AI ASISTENT</string>
+    <string name="auth_feature_cloud_title">SYNCHRONIZÁCIA ZÁPISNÍKA</string>
+    <string name="auth_feature_cloud_desc">Vaše poznámky, úlohy a téma sú bezpečne uložené a synchronizované cez Google účet.</string>
+    <string name="auth_feature_ai_title">GEMINI AI KOUČ DISCIPLÍNY</string>
+    <string name="auth_feature_ai_desc">Zhrnutia poznámok, denný plán a automatické rozdelenie cieľov do konkrétnych úloh.</string>
+    <string name="auth_feature_security_title">OCHRANA SÚKROMIA</string>
+    <string name="auth_feature_security_desc">Prístup k záznamom má výhradne prihlásený vlastník účtu cez App Check a bezpečnostné pravidlá.</string>
+    <string name="auth_btn_google_signin">PRIHLÁSIŤ SA CEZ GOOGLE</string>
+    <string name="auth_signing_in">OVERUJEM ÚČET…</string>
+    <string name="auth_footer_note">PO PRIHLÁSENÍ SA AUTOMATICKY NAČÍTA VÁŠ OSOBNÝ ZÁPISNÍK</string>
+
+    <string name="settings_account_title">GOOGLE ÚČET &amp; CLOUD</string>
+    <string name="settings_account_signed_in">PRIHLÁSENÝ POUŽÍVATEĽ</string>
+    <string name="settings_btn_sign_out">ODHLÁSIŤ SA</string>
+
+    <string name="ai_coach_title">GEMINI AI · KOUČ DISCIPLÍNY</string>
+    <string name="ai_coach_context_summary">KONTEXT: %1$d POZNÁMOK · %2$d ÚLOH</string>
+    <string name="ai_action_daily_plan">DENNÝ PLÁN</string>
+    <string name="ai_action_summarize_notes">ZHRNÚŤ POZNÁMKY</string>
+    <string name="ai_action_extract_tasks">ÚLOHY Z CIEĽA</string>
+    <string name="ai_prompt_hint">OPÝTAJTE SA GEMINI ALEBO ZADAJTE CIEĽ…</string>
+    <string name="ai_btn_generate_tasks">VYGENEROVAŤ ŠTRUKTÚROVANÉ ÚLOHY (JSON)</string>
+    <string name="ai_idle_hint">Vyberte rýchlu akciu vyššie alebo napíšte vlastnú požiadavku. Gemini dokáže pripraviť plán dňa, zhrnúť poznámky alebo navrhnúť úlohy na jedno kliknutie.</string>
+    <string name="ai_loading_text">GEMINI SPRACÚVA POŽIADAVKU…</string>
+    <string name="cd_ai_send">Odoslať požiadavku Gemini</string>
+</resources>

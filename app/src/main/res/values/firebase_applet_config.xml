@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<resources>
+    <string name="firestore_database_id" translatable="false">ai-studio-android-darkplan-c3fd559a-4d80-4c3c-a1bd-b26aabaad9b0</string>
+    <string name="recaptcha_site_key" translatable="false">6LfHy0YuAAAAAJFT2fxv58s1VjdzpblaMVvQdM4h</string>
+</resources>

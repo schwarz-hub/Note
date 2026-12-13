@@ -1,0 +1,152 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated Dark Planner user profile and preferences stored privately per user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID owning this profile."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "User display name (1-80 characters)."
+        },
+        "email": {
+          "type": "string",
+          "description": "Optional user email address (PII, owner-only read)."
+        },
+        "selectedThemeId": {
+          "type": "string",
+          "description": "Active notebook material theme identifier."
+        },
+        "clickCount": {
+          "type": "integer",
+          "description": "Persistent mechanical click counter value (0-999999)."
+        },
+        "counterSoundId": {
+          "type": "string",
+          "description": "Selected sci-fi click sound ID for the mechanical counter."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation server timestamp submitted via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update server timestamp submitted via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["userId", "displayName", "createdAt", "updatedAt"]
+    },
+    "PlannerNote": {
+      "title": "PlannerNote",
+      "description": "User-authored notebook note with color tag and optional sci-fi sound reminder.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase UID matching parent user document."
+        },
+        "title": {
+          "type": "string",
+          "description": "Note title (1-160 characters)."
+        },
+        "content": {
+          "type": "string",
+          "description": "Note body content (0-10000 characters)."
+        },
+        "colorKey": {
+          "type": "string",
+          "enum": ["DEFAULT", "AMBER", "CRIMSON", "EMERALD", "COBALT", "VIOLET", "BRONZE"],
+          "description": "Visual color tag key for the note."
+        },
+        "reminderTimeMillis": {
+          "type": "integer",
+          "description": "Optional epoch millis when sci-fi reminder should fire."
+        },
+        "reminderSoundId": {
+          "type": "string",
+          "description": "Selected sci-fi reminder sound ID (scifi_01..scifi_20)."
+        },
+        "localUpdatedAtMillis": {
+          "type": "integer",
+          "description": "Client display timestamp in epoch milliseconds."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation server timestamp submitted via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update server timestamp submitted via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["userId", "title", "content", "colorKey", "reminderSoundId", "createdAt", "updatedAt"]
+    },
+    "PlannerTask": {
+      "title": "PlannerTask",
+      "description": "User task item with completion state and color label.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase UID matching parent user document."
+        },
+        "title": {
+          "type": "string",
+          "description": "Task title (1-200 characters)."
+        },
+        "completed": {
+          "type": "boolean",
+          "description": "Completion flag for the task."
+        },
+        "colorKey": {
+          "type": "string",
+          "enum": ["DEFAULT", "AMBER", "CRIMSON", "EMERALD", "COBALT", "VIOLET", "BRONZE"],
+          "description": "Visual color tag key for the task."
+        },
+        "localCreatedAtMillis": {
+          "type": "integer",
+          "description": "Client creation timestamp in epoch milliseconds."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation server timestamp submitted via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update server timestamp submitted via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["userId", "title", "completed", "colorKey", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Private user profile and planner settings keyed by authenticated UID."
+    },
+    "/users/{userId}/notes/{noteId}": {
+      "schema": {
+        "$ref": "#/entities/PlannerNote"
+      },
+      "description": "User-owned notes synchronized with Dark Planner."
+    },
+    "/users/{userId}/tasks/{taskId}": {
+      "schema": {
+        "$ref": "#/entities/PlannerTask"
+      },
+      "description": "User-owned tasks synchronized with Dark Planner."
+    }
+  }
+}
